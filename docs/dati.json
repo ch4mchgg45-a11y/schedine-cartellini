@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-11-28T17:36+00:00",
+ "aggiornato": "2026-11-28T22:29+00:00",
  "stagione": "2026/27",
  "giornata": 13,
- "designazioni_pubblicate": null,
+ "designazioni_pubblicate": "26/11/2026",
  "variazioni": [],
- "errore_aia": "AIA non raggiungibile: https://www.aia-figc.it/designazioni/can/",
+ "errore_aia": null,
  "margine_sicurezza_%": 5,
  "partite": [
   {
