@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-02T13:52+00:00",
+ "aggiornato": "2026-12-03T11:40+00:00",
  "stagione": "2026/27",
  "giornata": 14,
  "designazioni_pubblicate": "02/12/2026",
@@ -16,8 +16,8 @@
    "arbitro_partite": 53,
    "arbitro_fattore": 1.03,
    "arbitro_media_cartellini": 4.29,
-   "attesi_squadre": 4.34,
-   "attesi": 4.23,
+   "attesi_squadre": 4.33,
+   "attesi": 4.22,
    "squilibrio": 0.4,
    "fonte_squilibrio": "modello gol",
    "derby": false,
@@ -25,51 +25,51 @@
     {
      "linea": 2.5,
      "over": {
-      "prob": 78.4,
+      "prob": 78.3,
       "giusta": 1.28,
       "minima": 1.34
      },
      "under": {
-      "prob": 21.6,
-      "giusta": 4.63,
-      "minima": 4.86
+      "prob": 21.7,
+      "giusta": 4.61,
+      "minima": 4.84
      }
     },
     {
      "linea": 3.5,
      "over": {
-      "prob": 60.3,
+      "prob": 60.1,
       "giusta": 1.66,
-      "minima": 1.74
+      "minima": 1.75
      },
      "under": {
-      "prob": 39.7,
-      "giusta": 2.52,
-      "minima": 2.64
+      "prob": 39.9,
+      "giusta": 2.51,
+      "minima": 2.63
      }
     },
     {
      "linea": 4.5,
      "over": {
-      "prob": 41.5,
-      "giusta": 2.41,
-      "minima": 2.53
+      "prob": 41.3,
+      "giusta": 2.42,
+      "minima": 2.54
      },
      "under": {
-      "prob": 58.5,
-      "giusta": 1.71,
+      "prob": 58.7,
+      "giusta": 1.7,
       "minima": 1.79
      }
     },
     {
      "linea": 5.5,
      "over": {
-      "prob": 25.6,
-      "giusta": 3.91,
-      "minima": 4.1
+      "prob": 25.4,
+      "giusta": 3.93,
+      "minima": 4.13
      },
      "under": {
-      "prob": 74.4,
+      "prob": 74.6,
       "giusta": 1.34,
       "minima": 1.41
      }
@@ -90,19 +90,19 @@
    "arbitro_media_cartellini": null,
    "attesi_squadre": 4.02,
    "attesi": 3.69,
-   "squilibrio": 0.62,
+   "squilibrio": 0.61,
    "fonte_squilibrio": "modello gol",
    "derby": false,
    "linee": [
     {
      "linea": 2.5,
      "over": {
-      "prob": 70.3,
+      "prob": 70.4,
       "giusta": 1.42,
       "minima": 1.49
      },
      "under": {
-      "prob": 29.7,
+      "prob": 29.6,
       "giusta": 3.37,
       "minima": 3.54
      }
@@ -129,7 +129,7 @@
      },
      "under": {
       "prob": 68.7,
-      "giusta": 1.45,
+      "giusta": 1.46,
       "minima": 1.53
      }
     },
@@ -138,7 +138,7 @@
      "over": {
       "prob": 17.5,
       "giusta": 5.73,
-      "minima": 6.02
+      "minima": 6.01
      },
      "under": {
       "prob": 82.5,
@@ -209,8 +209,8 @@
      "linea": 5.5,
      "over": {
       "prob": 11.4,
-      "giusta": 8.76,
-      "minima": 9.2
+      "giusta": 8.75,
+      "minima": 9.19
      },
      "under": {
       "prob": 88.6,
@@ -268,8 +268,8 @@
      "linea": 4.5,
      "over": {
       "prob": 7.1,
-      "giusta": 14.01,
-      "minima": 14.71
+      "giusta": 14.0,
+      "minima": 14.7
      },
      "under": {
       "prob": 92.9,
@@ -281,8 +281,8 @@
      "linea": 5.5,
      "over": {
       "prob": 2.6,
-      "giusta": 38.53,
-      "minima": 40.45
+      "giusta": 38.49,
+      "minima": 40.41
      },
      "under": {
       "prob": 97.4,
@@ -376,60 +376,60 @@
    "arbitro_partite": 80,
    "arbitro_fattore": 0.87,
    "arbitro_media_cartellini": 3.29,
-   "attesi_squadre": 3.92,
-   "attesi": 3.31,
-   "squilibrio": 0.19,
+   "attesi_squadre": 3.91,
+   "attesi": 3.29,
+   "squilibrio": 0.2,
    "fonte_squilibrio": "modello gol",
    "derby": false,
    "linee": [
     {
      "linea": 2.5,
      "over": {
-      "prob": 63.3,
+      "prob": 63.1,
       "giusta": 1.58,
       "minima": 1.66
      },
      "under": {
-      "prob": 36.7,
-      "giusta": 2.72,
-      "minima": 2.86
+      "prob": 36.9,
+      "giusta": 2.71,
+      "minima": 2.85
      }
     },
     {
      "linea": 3.5,
      "over": {
-      "prob": 41.9,
-      "giusta": 2.39,
-      "minima": 2.51
+      "prob": 41.6,
+      "giusta": 2.4,
+      "minima": 2.52
      },
      "under": {
-      "prob": 58.1,
-      "giusta": 1.72,
-      "minima": 1.81
+      "prob": 58.4,
+      "giusta": 1.71,
+      "minima": 1.8
      }
     },
     {
      "linea": 4.5,
      "over": {
-      "prob": 24.2,
-      "giusta": 4.13,
-      "minima": 4.33
+      "prob": 24.1,
+      "giusta": 4.16,
+      "minima": 4.36
      },
      "under": {
-      "prob": 75.8,
+      "prob": 75.9,
       "giusta": 1.32,
-      "minima": 1.39
+      "minima": 1.38
      }
     },
     {
      "linea": 5.5,
      "over": {
-      "prob": 12.4,
-      "giusta": 8.04,
-      "minima": 8.44
+      "prob": 12.3,
+      "giusta": 8.12,
+      "minima": 8.52
      },
      "under": {
-      "prob": 87.6,
+      "prob": 87.7,
       "giusta": 1.14,
       "minima": 1.2
      }
@@ -483,12 +483,12 @@
     {
      "linea": 4.5,
      "over": {
-      "prob": 18.0,
+      "prob": 18.1,
       "giusta": 5.54,
       "minima": 5.82
      },
      "under": {
-      "prob": 82.0,
+      "prob": 81.9,
       "giusta": 1.22,
       "minima": 1.28
      }
@@ -521,7 +521,7 @@
    "arbitro_fattore": 0.8,
    "arbitro_media_cartellini": 2.78,
    "attesi_squadre": 3.42,
-   "attesi": 2.53,
+   "attesi": 2.54,
    "squilibrio": 0.56,
    "fonte_squilibrio": "modello gol",
    "derby": false,
@@ -529,12 +529,12 @@
     {
      "linea": 2.5,
      "over": {
-      "prob": 46.0,
+      "prob": 46.1,
       "giusta": 2.17,
       "minima": 2.28
      },
      "under": {
-      "prob": 54.0,
+      "prob": 53.9,
       "giusta": 1.85,
       "minima": 1.95
      }
@@ -556,7 +556,7 @@
      "linea": 4.5,
      "over": {
       "prob": 12.0,
-      "giusta": 8.34,
+      "giusta": 8.33,
       "minima": 8.75
      },
      "under": {
@@ -569,8 +569,8 @@
      "linea": 5.5,
      "over": {
       "prob": 5.0,
-      "giusta": 19.99,
-      "minima": 20.99
+      "giusta": 19.97,
+      "minima": 20.96
      },
      "under": {
       "prob": 95.0,
@@ -602,7 +602,7 @@
      "linea": 2.5,
      "over": {
       "prob": 53.6,
-      "giusta": 1.87,
+      "giusta": 1.86,
       "minima": 1.96
      },
      "under": {
@@ -616,7 +616,7 @@
      "over": {
       "prob": 32.1,
       "giusta": 3.12,
-      "minima": 3.28
+      "minima": 3.27
      },
      "under": {
       "prob": 67.9,
@@ -641,8 +641,8 @@
      "linea": 5.5,
      "over": {
       "prob": 7.6,
-      "giusta": 13.14,
-      "minima": 13.8
+      "giusta": 13.13,
+      "minima": 13.78
      },
      "under": {
       "prob": 92.4,
@@ -665,7 +665,7 @@
    "arbitro_fattore": 0.85,
    "arbitro_media_cartellini": 3.25,
    "attesi_squadre": 3.77,
-   "attesi": 3.17,
+   "attesi": 3.18,
    "squilibrio": 0.11,
    "fonte_squilibrio": "modello gol",
    "derby": false,
@@ -686,12 +686,12 @@
     {
      "linea": 3.5,
      "over": {
-      "prob": 39.0,
+      "prob": 39.1,
       "giusta": 2.56,
       "minima": 2.69
      },
      "under": {
-      "prob": 61.0,
+      "prob": 60.9,
       "giusta": 1.64,
       "minima": 1.72
      }
@@ -713,7 +713,7 @@
      "linea": 5.5,
      "over": {
       "prob": 10.9,
-      "giusta": 9.16,
+      "giusta": 9.15,
       "minima": 9.61
      },
      "under": {
