@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T22:42+00:00",
+ "aggiornato": "2026-12-06T17:55+00:00",
  "stagione": "2026/27",
  "giornata": 14,
  "designazioni_pubblicate": "02/12/2026",
@@ -38,12 +38,12 @@
     {
      "linea": 3.5,
      "over": {
-      "prob": 60.5,
+      "prob": 60.4,
       "giusta": 1.65,
       "minima": 1.74
      },
      "under": {
-      "prob": 39.5,
+      "prob": 39.6,
       "giusta": 2.53,
       "minima": 2.65
      }
@@ -89,7 +89,7 @@
    "arbitro_fattore": 1.0,
    "arbitro_media_cartellini": null,
    "attesi_squadre": 4.02,
-   "attesi": 3.73,
+   "attesi": 3.72,
    "squilibrio": 0.55,
    "fonte_squilibrio": "quote 1X2",
    "derby": false,
@@ -197,7 +197,7 @@
      "over": {
       "prob": 21.9,
       "giusta": 4.58,
-      "minima": 4.8
+      "minima": 4.81
      },
      "under": {
       "prob": 78.1,
@@ -243,7 +243,7 @@
      "over": {
       "prob": 35.7,
       "giusta": 2.8,
-      "minima": 2.95
+      "minima": 2.94
      },
      "under": {
       "prob": 64.3,
@@ -281,8 +281,8 @@
      "linea": 5.5,
      "over": {
       "prob": 2.6,
-      "giusta": 38.71,
-      "minima": 40.64
+      "giusta": 38.69,
+      "minima": 40.62
      },
      "under": {
       "prob": 97.4,
@@ -391,7 +391,7 @@
      },
      "under": {
       "prob": 37.1,
-      "giusta": 2.69,
+      "giusta": 2.7,
       "minima": 2.83
      }
     },
@@ -400,7 +400,7 @@
      "over": {
       "prob": 41.4,
       "giusta": 2.41,
-      "minima": 2.54
+      "minima": 2.53
      },
      "under": {
       "prob": 58.6,
@@ -569,7 +569,7 @@
      "linea": 5.5,
      "over": {
       "prob": 4.7,
-      "giusta": 21.36,
+      "giusta": 21.35,
       "minima": 22.42
      },
      "under": {
