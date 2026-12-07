@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-06T22:47+00:00",
+ "aggiornato": "2026-12-07T22:56+00:00",
  "stagione": "2026/27",
  "giornata": 14,
- "designazioni_pubblicate": null,
+ "designazioni_pubblicate": "02/12/2026",
  "variazioni": [],
- "errore_aia": "AIA non raggiungibile: https://www.aia-figc.it/designazioni/can/",
+ "errore_aia": null,
  "margine_sicurezza_%": 5,
  "partite": [
   {
@@ -31,7 +31,7 @@
      },
      "under": {
       "prob": 21.5,
-      "giusta": 4.66,
+      "giusta": 4.65,
       "minima": 4.89
      }
     },
@@ -39,7 +39,7 @@
      "linea": 3.5,
      "over": {
       "prob": 60.4,
-      "giusta": 1.65,
+      "giusta": 1.66,
       "minima": 1.74
      },
      "under": {
@@ -65,7 +65,7 @@
      "linea": 5.5,
      "over": {
       "prob": 25.7,
-      "giusta": 3.88,
+      "giusta": 3.89,
       "minima": 4.08
      },
      "under": {
@@ -112,12 +112,12 @@
      "over": {
       "prob": 50.6,
       "giusta": 1.98,
-      "minima": 2.07
+      "minima": 2.08
      },
      "under": {
       "prob": 49.4,
       "giusta": 2.02,
-      "minima": 2.13
+      "minima": 2.12
      }
     },
     {
@@ -137,8 +137,8 @@
      "linea": 5.5,
      "over": {
       "prob": 17.9,
-      "giusta": 5.57,
-      "minima": 5.85
+      "giusta": 5.58,
+      "minima": 5.86
      },
      "under": {
       "prob": 82.1,
@@ -169,25 +169,25 @@
     {
      "linea": 2.5,
      "over": {
-      "prob": 60.5,
+      "prob": 60.6,
       "giusta": 1.65,
       "minima": 1.73
      },
      "under": {
-      "prob": 39.5,
-      "giusta": 2.53,
+      "prob": 39.4,
+      "giusta": 2.54,
       "minima": 2.66
      }
     },
     {
      "linea": 3.5,
      "over": {
-      "prob": 38.9,
+      "prob": 39.0,
       "giusta": 2.57,
-      "minima": 2.7
+      "minima": 2.69
      },
      "under": {
-      "prob": 61.1,
+      "prob": 61.0,
       "giusta": 1.64,
       "minima": 1.72
      }
@@ -196,8 +196,8 @@
      "linea": 4.5,
      "over": {
       "prob": 21.9,
-      "giusta": 4.58,
-      "minima": 4.81
+      "giusta": 4.57,
+      "minima": 4.79
      },
      "under": {
       "prob": 78.1,
@@ -209,8 +209,8 @@
      "linea": 5.5,
      "over": {
       "prob": 10.9,
-      "giusta": 9.21,
-      "minima": 9.67
+      "giusta": 9.19,
+      "minima": 9.64
      },
      "under": {
       "prob": 89.1,
@@ -268,7 +268,7 @@
      "linea": 4.5,
      "over": {
       "prob": 7.1,
-      "giusta": 14.06,
+      "giusta": 14.05,
       "minima": 14.76
      },
      "under": {
@@ -281,8 +281,8 @@
      "linea": 5.5,
      "over": {
       "prob": 2.6,
-      "giusta": 38.69,
-      "minima": 40.62
+      "giusta": 38.68,
+      "minima": 40.61
      },
      "under": {
       "prob": 97.4,
@@ -377,7 +377,7 @@
    "arbitro_fattore": 0.87,
    "arbitro_media_cartellini": 3.29,
    "attesi_squadre": 3.91,
-   "attesi": 3.28,
+   "attesi": 3.29,
    "squilibrio": 0.22,
    "fonte_squilibrio": "quote 1X2",
    "derby": false,
@@ -398,12 +398,12 @@
     {
      "linea": 3.5,
      "over": {
-      "prob": 41.4,
+      "prob": 41.5,
       "giusta": 2.41,
       "minima": 2.53
      },
      "under": {
-      "prob": 58.6,
+      "prob": 58.5,
       "giusta": 1.71,
       "minima": 1.79
      }
@@ -412,8 +412,8 @@
      "linea": 4.5,
      "over": {
       "prob": 23.9,
-      "giusta": 4.19,
-      "minima": 4.4
+      "giusta": 4.18,
+      "minima": 4.39
      },
      "under": {
       "prob": 76.1,
@@ -425,8 +425,8 @@
      "linea": 5.5,
      "over": {
       "prob": 12.2,
-      "giusta": 8.2,
-      "minima": 8.61
+      "giusta": 8.18,
+      "minima": 8.59
      },
      "under": {
       "prob": 87.8,
@@ -447,7 +447,7 @@
    "arbitro": "Rosario Abisso",
    "arbitro_partite": 119,
    "arbitro_fattore": 1.0,
-   "arbitro_media_cartellini": 4.2,
+   "arbitro_media_cartellini": 4.32,
    "attesi_squadre": 3.12,
    "attesi": 2.9,
    "squilibrio": 0.54,
@@ -485,7 +485,7 @@
      "over": {
       "prob": 17.4,
       "giusta": 5.76,
-      "minima": 6.04
+      "minima": 6.05
      },
      "under": {
       "prob": 82.6,
@@ -496,12 +496,12 @@
     {
      "linea": 5.5,
      "over": {
-      "prob": 8.1,
+      "prob": 8.0,
       "giusta": 12.42,
-      "minima": 13.04
+      "minima": 13.05
      },
      "under": {
-      "prob": 91.9,
+      "prob": 92.0,
       "giusta": 1.09,
       "minima": 1.14
      }
@@ -529,12 +529,12 @@
     {
      "linea": 2.5,
      "over": {
-      "prob": 44.9,
-      "giusta": 2.23,
-      "minima": 2.34
+      "prob": 45.1,
+      "giusta": 2.22,
+      "minima": 2.33
      },
      "under": {
-      "prob": 55.1,
+      "prob": 54.9,
       "giusta": 1.82,
       "minima": 1.91
      }
@@ -542,12 +542,12 @@
     {
      "linea": 3.5,
      "over": {
-      "prob": 24.4,
-      "giusta": 4.11,
-      "minima": 4.31
+      "prob": 24.5,
+      "giusta": 4.09,
+      "minima": 4.29
      },
      "under": {
-      "prob": 75.6,
+      "prob": 75.5,
       "giusta": 1.32,
       "minima": 1.39
      }
@@ -555,22 +555,22 @@
     {
      "linea": 4.5,
      "over": {
-      "prob": 11.4,
-      "giusta": 8.78,
-      "minima": 9.22
+      "prob": 11.5,
+      "giusta": 8.73,
+      "minima": 9.16
      },
      "under": {
-      "prob": 88.6,
+      "prob": 88.5,
       "giusta": 1.13,
-      "minima": 1.18
+      "minima": 1.19
      }
     },
     {
      "linea": 5.5,
      "over": {
       "prob": 4.7,
-      "giusta": 21.35,
-      "minima": 22.42
+      "giusta": 21.18,
+      "minima": 22.24
      },
      "under": {
       "prob": 95.3,
@@ -601,14 +601,14 @@
     {
      "linea": 2.5,
      "over": {
-      "prob": 53.9,
+      "prob": 53.8,
       "giusta": 1.86,
       "minima": 1.95
      },
      "under": {
-      "prob": 46.1,
+      "prob": 46.2,
       "giusta": 2.17,
-      "minima": 2.28
+      "minima": 2.27
      }
     },
     {
@@ -628,7 +628,7 @@
      "linea": 4.5,
      "over": {
       "prob": 16.8,
-      "giusta": 5.95,
+      "giusta": 5.96,
       "minima": 6.25
      },
      "under": {
@@ -641,8 +641,8 @@
      "linea": 5.5,
      "over": {
       "prob": 7.7,
-      "giusta": 12.97,
-      "minima": 13.62
+      "giusta": 12.98,
+      "minima": 13.63
      },
      "under": {
       "prob": 92.3,
