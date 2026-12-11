@@ -1,415 +1,389 @@
 {
- "aggiornato": "2026-12-10T06:16+00:00",
+ "aggiornato": "2026-12-11T02:41+00:00",
  "stagione": "2026/27",
- "giornata": 14,
- "designazioni_pubblicate": "02/12/2026",
+ "giornata": 15,
+ "designazioni_pubblicate": "10/12/2026",
  "variazioni": [],
  "errore_aia": null,
  "margine_sicurezza_%": 5,
  "partite": [
   {
-   "data": "2026-12-04",
+   "data": "2026-12-11",
    "ora": "20:45",
-   "casa": "Bologna",
-   "ospite": "Roma",
-   "arbitro": "Matteo Marcenaro",
-   "arbitro_partite": 54,
-   "arbitro_fattore": 1.04,
-   "arbitro_media_cartellini": 4.36,
-   "attesi_squadre": 4.44,
-   "attesi": 4.42,
-   "squilibrio": 0.34,
+   "casa": "Udinese",
+   "ospite": "Frosinone",
+   "arbitro": "Andrea Calzavara",
+   "arbitro_partite": 5,
+   "arbitro_fattore": 0.86,
+   "arbitro_media_cartellini": 2.4,
+   "attesi_squadre": 3.51,
+   "attesi": 2.87,
+   "squilibrio": 0.33,
    "fonte_squilibrio": "modello gol",
    "derby": false,
    "linee": [
     {
      "linea": 2.5,
      "over": {
-      "prob": 80.7,
-      "giusta": 1.24,
-      "minima": 1.3
+      "prob": 53.9,
+      "giusta": 1.85,
+      "minima": 1.95
      },
      "under": {
-      "prob": 19.3,
-      "giusta": 5.19,
-      "minima": 5.45
+      "prob": 46.1,
+      "giusta": 2.17,
+      "minima": 2.28
      }
     },
     {
      "linea": 3.5,
      "over": {
-      "prob": 63.5,
-      "giusta": 1.57,
-      "minima": 1.65
+      "prob": 32.4,
+      "giusta": 3.09,
+      "minima": 3.24
      },
      "under": {
-      "prob": 36.5,
-      "giusta": 2.74,
-      "minima": 2.88
+      "prob": 67.6,
+      "giusta": 1.48,
+      "minima": 1.55
      }
     },
     {
      "linea": 4.5,
      "over": {
-      "prob": 44.9,
-      "giusta": 2.23,
-      "minima": 2.34
+      "prob": 16.9,
+      "giusta": 5.92,
+      "minima": 6.22
      },
      "under": {
-      "prob": 55.1,
-      "giusta": 1.82,
-      "minima": 1.91
+      "prob": 83.1,
+      "giusta": 1.2,
+      "minima": 1.26
      }
     },
     {
      "linea": 5.5,
      "over": {
-      "prob": 28.6,
-      "giusta": 3.49,
-      "minima": 3.67
+      "prob": 7.8,
+      "giusta": 12.88,
+      "minima": 13.52
      },
      "under": {
-      "prob": 71.4,
+      "prob": 92.2,
+      "giusta": 1.08,
+      "minima": 1.14
+     }
+    }
+   ],
+   "giocata": false,
+   "cartellini_reali": null,
+   "attesi_pubblicati": null
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "15:00",
+   "casa": "Cagliari",
+   "ospite": "Venezia",
+   "arbitro": "Ermanno Feliciani",
+   "arbitro_partite": 45,
+   "arbitro_fattore": 0.72,
+   "arbitro_media_cartellini": 2.59,
+   "attesi_squadre": 3.04,
+   "attesi": 2.13,
+   "squilibrio": 0.23,
+   "fonte_squilibrio": "modello gol",
+   "derby": false,
+   "linee": [
+    {
+     "linea": 2.5,
+     "over": {
+      "prob": 35.7,
+      "giusta": 2.8,
+      "minima": 2.94
+     },
+     "under": {
+      "prob": 64.3,
+      "giusta": 1.55,
+      "minima": 1.63
+     }
+    },
+    {
+     "linea": 3.5,
+     "over": {
+      "prob": 17.2,
+      "giusta": 5.81,
+      "minima": 6.1
+     },
+     "under": {
+      "prob": 82.8,
+      "giusta": 1.21,
+      "minima": 1.27
+     }
+    },
+    {
+     "linea": 4.5,
+     "over": {
+      "prob": 7.1,
+      "giusta": 14.02,
+      "minima": 14.72
+     },
+     "under": {
+      "prob": 92.9,
+      "giusta": 1.08,
+      "minima": 1.13
+     }
+    },
+    {
+     "linea": 5.5,
+     "over": {
+      "prob": 2.6,
+      "giusta": 38.54,
+      "minima": 40.46
+     },
+     "under": {
+      "prob": 97.4,
+      "giusta": 1.03,
+      "minima": 1.08
+     }
+    }
+   ],
+   "giocata": false,
+   "cartellini_reali": null,
+   "attesi_pubblicati": null
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "18:00",
+   "casa": "Lecce",
+   "ospite": "Sassuolo",
+   "arbitro": "Maurizio Mariani",
+   "arbitro_partite": 149,
+   "arbitro_fattore": 1.01,
+   "arbitro_media_cartellini": 3.94,
+   "attesi_squadre": 3.76,
+   "attesi": 3.77,
+   "squilibrio": 0.02,
+   "fonte_squilibrio": "modello gol",
+   "derby": false,
+   "linee": [
+    {
+     "linea": 2.5,
+     "over": {
+      "prob": 71.6,
       "giusta": 1.4,
       "minima": 1.47
+     },
+     "under": {
+      "prob": 28.4,
+      "giusta": 3.53,
+      "minima": 3.7
+     }
+    },
+    {
+     "linea": 3.5,
+     "over": {
+      "prob": 51.5,
+      "giusta": 1.94,
+      "minima": 2.04
+     },
+     "under": {
+      "prob": 48.5,
+      "giusta": 2.06,
+      "minima": 2.16
+     }
+    },
+    {
+     "linea": 4.5,
+     "over": {
+      "prob": 32.8,
+      "giusta": 3.05,
+      "minima": 3.2
+     },
+     "under": {
+      "prob": 67.2,
+      "giusta": 1.49,
+      "minima": 1.56
+     }
+    },
+    {
+     "linea": 5.5,
+     "over": {
+      "prob": 18.6,
+      "giusta": 5.38,
+      "minima": 5.65
+     },
+     "under": {
+      "prob": 81.4,
+      "giusta": 1.23,
+      "minima": 1.29
      }
     }
    ],
-   "giocata": true,
-   "cartellini_reali": 6,
-   "attesi_pubblicati": 4.24
+   "giocata": false,
+   "cartellini_reali": null,
+   "attesi_pubblicati": null
   },
   {
-   "data": "2026-12-05",
-   "ora": "15:00",
-   "casa": "Monza",
-   "ospite": "Como",
-   "arbitro": "Mazzoni",
-   "arbitro_partite": 1,
-   "arbitro_fattore": 0.9,
-   "arbitro_media_cartellini": 1.0,
-   "attesi_squadre": 3.74,
-   "attesi": 3.12,
-   "squilibrio": 0.5,
+   "data": "2026-12-12",
+   "ora": "20:45",
+   "casa": "Como",
+   "ospite": "Bologna",
+   "arbitro": "Marco Guida",
+   "arbitro_partite": 125,
+   "arbitro_fattore": 0.94,
+   "arbitro_media_cartellini": 3.65,
+   "attesi_squadre": 4.39,
+   "attesi": 3.93,
+   "squilibrio": 0.37,
    "fonte_squilibrio": "modello gol",
    "derby": false,
    "linee": [
     {
      "linea": 2.5,
      "over": {
-      "prob": 59.5,
-      "giusta": 1.68,
-      "minima": 1.76
+      "prob": 74.1,
+      "giusta": 1.35,
+      "minima": 1.42
      },
      "under": {
-      "prob": 40.5,
-      "giusta": 2.47,
-      "minima": 2.59
+      "prob": 25.9,
+      "giusta": 3.87,
+      "minima": 4.06
      }
     },
     {
      "linea": 3.5,
      "over": {
-      "prob": 37.9,
-      "giusta": 2.64,
-      "minima": 2.77
+      "prob": 54.6,
+      "giusta": 1.83,
+      "minima": 1.92
      },
      "under": {
-      "prob": 62.1,
-      "giusta": 1.61,
-      "minima": 1.69
+      "prob": 45.4,
+      "giusta": 2.2,
+      "minima": 2.31
      }
     },
     {
      "linea": 4.5,
      "over": {
-      "prob": 21.0,
-      "giusta": 4.75,
-      "minima": 4.99
+      "prob": 35.8,
+      "giusta": 2.8,
+      "minima": 2.94
      },
      "under": {
-      "prob": 79.0,
-      "giusta": 1.27,
+      "prob": 64.2,
+      "giusta": 1.56,
+      "minima": 1.63
+     }
+    },
+    {
+     "linea": 5.5,
+     "over": {
+      "prob": 20.9,
+      "giusta": 4.78,
+      "minima": 5.02
+     },
+     "under": {
+      "prob": 79.1,
+      "giusta": 1.26,
       "minima": 1.33
      }
-    },
-    {
-     "linea": 5.5,
-     "over": {
-      "prob": 10.3,
-      "giusta": 9.67,
-      "minima": 10.15
-     },
-     "under": {
-      "prob": 89.7,
-      "giusta": 1.12,
-      "minima": 1.17
-     }
     }
    ],
-   "giocata": true,
-   "cartellini_reali": 1,
-   "attesi_pubblicati": 3.72
+   "giocata": false,
+   "cartellini_reali": null,
+   "attesi_pubblicati": null
   },
   {
-   "data": "2026-12-05",
-   "ora": "18:00",
-   "casa": "Frosinone",
-   "ospite": "Inter",
-   "arbitro": "Livio Marinelli",
-   "arbitro_partite": 75,
-   "arbitro_fattore": 0.93,
-   "arbitro_media_cartellini": 3.39,
-   "attesi_squadre": 3.53,
-   "attesi": 3.16,
-   "squilibrio": 0.29,
+   "data": "2026-12-13",
+   "ora": "12:30",
+   "casa": "Lazio",
+   "ospite": "Roma",
+   "arbitro": "Fabio Maresca",
+   "arbitro_partite": 136,
+   "arbitro_fattore": 1.15,
+   "arbitro_media_cartellini": 4.67,
+   "attesi_squadre": 5.2,
+   "attesi": 6.94,
+   "squilibrio": 0.21,
    "fonte_squilibrio": "modello gol",
-   "derby": false,
+   "derby": true,
    "linee": [
     {
      "linea": 2.5,
      "over": {
-      "prob": 60.3,
-      "giusta": 1.66,
-      "minima": 1.74
+      "prob": 96.5,
+      "giusta": 1.04,
+      "minima": 1.09
      },
      "under": {
-      "prob": 39.7,
-      "giusta": 2.52,
-      "minima": 2.64
+      "prob": 3.5,
+      "giusta": 28.58,
+      "minima": 30.01
      }
     },
     {
      "linea": 3.5,
      "over": {
-      "prob": 38.7,
-      "giusta": 2.59,
-      "minima": 2.71
+      "prob": 90.8,
+      "giusta": 1.1,
+      "minima": 1.16
      },
      "under": {
-      "prob": 61.3,
-      "giusta": 1.63,
-      "minima": 1.71
+      "prob": 9.2,
+      "giusta": 10.86,
+      "minima": 11.4
      }
     },
     {
      "linea": 4.5,
      "over": {
-      "prob": 21.7,
-      "giusta": 4.61,
-      "minima": 4.84
+      "prob": 81.2,
+      "giusta": 1.23,
+      "minima": 1.29
      },
      "under": {
-      "prob": 78.3,
-      "giusta": 1.28,
-      "minima": 1.34
+      "prob": 18.8,
+      "giusta": 5.33,
+      "minima": 5.6
      }
     },
     {
      "linea": 5.5,
      "over": {
-      "prob": 10.7,
-      "giusta": 9.31,
-      "minima": 9.77
+      "prob": 68.4,
+      "giusta": 1.46,
+      "minima": 1.54
      },
      "under": {
-      "prob": 89.3,
-      "giusta": 1.12,
-      "minima": 1.18
+      "prob": 31.6,
+      "giusta": 3.16,
+      "minima": 3.32
      }
     }
    ],
-   "giocata": true,
-   "cartellini_reali": 3,
-   "attesi_pubblicati": 3.17
+   "giocata": false,
+   "cartellini_reali": null,
+   "attesi_pubblicati": null
   },
   {
-   "data": "2026-12-05",
-   "ora": "20:45",
-   "casa": "Napoli",
-   "ospite": "Lecce",
+   "data": "2026-12-13",
+   "ora": "15:00",
+   "casa": "Inter",
+   "ospite": "Torino",
    "arbitro": "Luca Zufferli",
    "arbitro_partite": 47,
    "arbitro_fattore": 0.74,
    "arbitro_media_cartellini": 2.77,
-   "attesi_squadre": 2.96,
-   "attesi": 2.03,
-   "squilibrio": 0.52,
+   "attesi_squadre": 2.72,
+   "attesi": 1.82,
+   "squilibrio": 0.69,
    "fonte_squilibrio": "modello gol",
    "derby": false,
    "linee": [
     {
      "linea": 2.5,
-     "over": {
-      "prob": 33.1,
-      "giusta": 3.02,
-      "minima": 3.17
-     },
-     "under": {
-      "prob": 66.9,
-      "giusta": 1.49,
-      "minima": 1.57
-     }
-    },
-    {
-     "linea": 3.5,
-     "over": {
-      "prob": 15.4,
-      "giusta": 6.49,
-      "minima": 6.82
-     },
-     "under": {
-      "prob": 84.6,
-      "giusta": 1.18,
-      "minima": 1.24
-     }
-    },
-    {
-     "linea": 4.5,
-     "over": {
-      "prob": 6.2,
-      "giusta": 16.26,
-      "minima": 17.07
-     },
-     "under": {
-      "prob": 93.8,
-      "giusta": 1.07,
-      "minima": 1.12
-     }
-    },
-    {
-     "linea": 5.5,
-     "over": {
-      "prob": 2.2,
-      "giusta": 46.37,
-      "minima": 48.69
-     },
-     "under": {
-      "prob": 97.8,
-      "giusta": 1.02,
-      "minima": 1.07
-     }
-    }
-   ],
-   "giocata": true,
-   "cartellini_reali": 1,
-   "attesi_pubblicati": 2.13
-  },
-  {
-   "data": "2026-12-06",
-   "ora": "12:30",
-   "casa": "Genoa",
-   "ospite": "Torino",
-   "arbitro": "Di Loreto",
-   "arbitro_partite": 1,
-   "arbitro_fattore": 1.02,
-   "arbitro_media_cartellini": 4.0,
-   "attesi_squadre": 3.38,
-   "attesi": 3.4,
-   "squilibrio": 0.12,
-   "fonte_squilibrio": "modello gol",
-   "derby": false,
-   "linee": [
-    {
-     "linea": 2.5,
-     "over": {
-      "prob": 65.1,
-      "giusta": 1.54,
-      "minima": 1.61
-     },
-     "under": {
-      "prob": 34.9,
-      "giusta": 2.87,
-      "minima": 3.01
-     }
-    },
-    {
-     "linea": 3.5,
-     "over": {
-      "prob": 43.9,
-      "giusta": 2.28,
-      "minima": 2.39
-     },
-     "under": {
-      "prob": 56.1,
-      "giusta": 1.78,
-      "minima": 1.87
-     }
-    },
-    {
-     "linea": 4.5,
-     "over": {
-      "prob": 25.9,
-      "giusta": 3.86,
-      "minima": 4.05
-     },
-     "under": {
-      "prob": 74.1,
-      "giusta": 1.35,
-      "minima": 1.42
-     }
-    },
-    {
-     "linea": 5.5,
-     "over": {
-      "prob": 13.6,
-      "giusta": 7.35,
-      "minima": 7.72
-     },
-     "under": {
-      "prob": 86.4,
-      "giusta": 1.16,
-      "minima": 1.22
-     }
-    }
-   ],
-   "giocata": true,
-   "cartellini_reali": 4,
-   "attesi_pubblicati": 3.24
-  },
-  {
-   "data": "2026-12-06",
-   "ora": "15:00",
-   "casa": "Lazio",
-   "ospite": "Atalanta",
-   "arbitro": "Juan Luca Sacchi",
-   "arbitro_partite": 81,
-   "arbitro_fattore": 0.89,
-   "arbitro_media_cartellini": 3.41,
-   "attesi_squadre": 4.05,
-   "attesi": 3.5,
-   "squilibrio": 0.2,
-   "fonte_squilibrio": "modello gol",
-   "derby": false,
-   "linee": [
-    {
-     "linea": 2.5,
-     "over": {
-      "prob": 67.0,
-      "giusta": 1.49,
-      "minima": 1.57
-     },
-     "under": {
-      "prob": 33.0,
-      "giusta": 3.03,
-      "minima": 3.18
-     }
-    },
-    {
-     "linea": 3.5,
-     "over": {
-      "prob": 45.9,
-      "giusta": 2.18,
-      "minima": 2.29
-     },
-     "under": {
-      "prob": 54.1,
-      "giusta": 1.85,
-      "minima": 1.94
-     }
-    },
-    {
-     "linea": 4.5,
      "over": {
       "prob": 27.7,
       "giusta": 3.61,
@@ -422,106 +396,276 @@
      }
     },
     {
-     "linea": 5.5,
+     "linea": 3.5,
      "over": {
-      "prob": 14.9,
-      "giusta": 6.72,
-      "minima": 7.06
+      "prob": 11.9,
+      "giusta": 8.42,
+      "minima": 8.84
      },
      "under": {
-      "prob": 85.1,
-      "giusta": 1.17,
-      "minima": 1.23
+      "prob": 88.1,
+      "giusta": 1.13,
+      "minima": 1.19
+     }
+    },
+    {
+     "linea": 4.5,
+     "over": {
+      "prob": 4.4,
+      "giusta": 22.94,
+      "minima": 24.09
+     },
+     "under": {
+      "prob": 95.6,
+      "giusta": 1.05,
+      "minima": 1.1
+     }
+    },
+    {
+     "linea": 5.5,
+     "over": {
+      "prob": 1.4,
+      "giusta": 71.18,
+      "minima": 74.73
+     },
+     "under": {
+      "prob": 98.6,
+      "giusta": 1.01,
+      "minima": 1.06
      }
     }
    ],
-   "giocata": true,
-   "cartellini_reali": 6,
-   "attesi_pubblicati": 3.29
+   "giocata": false,
+   "cartellini_reali": null,
+   "attesi_pubblicati": null
   },
   {
-   "data": "2026-12-06",
+   "data": "2026-12-13",
    "ora": "18:00",
-   "casa": "Juventus",
-   "ospite": "Udinese",
-   "arbitro": "Rosario Abisso",
-   "arbitro_partite": 120,
-   "arbitro_fattore": 0.99,
-   "arbitro_media_cartellini": 4.2,
-   "attesi_squadre": 3.06,
-   "attesi": 2.82,
-   "squilibrio": 0.51,
+   "casa": "Parma",
+   "ospite": "Fiorentina",
+   "arbitro": "Davide Massa",
+   "arbitro_partite": 156,
+   "arbitro_fattore": 1.14,
+   "arbitro_media_cartellini": 4.83,
+   "attesi_squadre": 3.95,
+   "attesi": 4.44,
+   "squilibrio": 0.11,
    "fonte_squilibrio": "modello gol",
    "derby": false,
    "linee": [
     {
      "linea": 2.5,
      "over": {
-      "prob": 52.9,
-      "giusta": 1.89,
-      "minima": 1.98
+      "prob": 81.0,
+      "giusta": 1.23,
+      "minima": 1.3
      },
      "under": {
-      "prob": 47.1,
-      "giusta": 2.12,
-      "minima": 2.23
+      "prob": 19.0,
+      "giusta": 5.27,
+      "minima": 5.53
      }
     },
     {
      "linea": 3.5,
      "over": {
-      "prob": 31.4,
-      "giusta": 3.19,
-      "minima": 3.34
+      "prob": 64.0,
+      "giusta": 1.56,
+      "minima": 1.64
      },
      "under": {
-      "prob": 68.6,
-      "giusta": 1.46,
-      "minima": 1.53
+      "prob": 36.0,
+      "giusta": 2.78,
+      "minima": 2.91
      }
     },
     {
      "linea": 4.5,
      "over": {
-      "prob": 16.2,
-      "giusta": 6.18,
-      "minima": 6.49
+      "prob": 45.4,
+      "giusta": 2.2,
+      "minima": 2.31
      },
      "under": {
-      "prob": 83.8,
-      "giusta": 1.19,
-      "minima": 1.25
+      "prob": 54.6,
+      "giusta": 1.83,
+      "minima": 1.92
      }
     },
     {
      "linea": 5.5,
      "over": {
-      "prob": 7.3,
-      "giusta": 13.62,
-      "minima": 14.3
+      "prob": 29.0,
+      "giusta": 3.44,
+      "minima": 3.62
      },
      "under": {
-      "prob": 92.7,
-      "giusta": 1.08,
-      "minima": 1.13
+      "prob": 71.0,
+      "giusta": 1.41,
+      "minima": 1.48
      }
     }
    ],
-   "giocata": true,
-   "cartellini_reali": 2,
-   "attesi_pubblicati": 2.9
+   "giocata": false,
+   "cartellini_reali": null,
+   "attesi_pubblicati": null
   },
   {
-   "data": "2026-12-06",
+   "data": "2026-12-13",
    "ora": "20:45",
-   "casa": "Milan",
-   "ospite": "Parma",
-   "arbitro": "Daniele Chiffi",
-   "arbitro_partite": 129,
-   "arbitro_fattore": 0.8,
-   "arbitro_media_cartellini": 2.72,
-   "attesi_squadre": 3.4,
-   "attesi": 2.53,
+   "casa": "Napoli",
+   "ospite": "Milan",
+   "arbitro": "Matteo Marcenaro",
+   "arbitro_partite": 54,
+   "arbitro_fattore": 1.04,
+   "arbitro_media_cartellini": 4.36,
+   "attesi_squadre": 3.14,
+   "attesi": 3.25,
+   "squilibrio": 0.04,
+   "fonte_squilibrio": "modello gol",
+   "derby": false,
+   "linee": [
+    {
+     "linea": 2.5,
+     "over": {
+      "prob": 62.2,
+      "giusta": 1.61,
+      "minima": 1.69
+     },
+     "under": {
+      "prob": 37.8,
+      "giusta": 2.65,
+      "minima": 2.78
+     }
+    },
+    {
+     "linea": 3.5,
+     "over": {
+      "prob": 40.7,
+      "giusta": 2.45,
+      "minima": 2.58
+     },
+     "under": {
+      "prob": 59.3,
+      "giusta": 1.69,
+      "minima": 1.77
+     }
+    },
+    {
+     "linea": 4.5,
+     "over": {
+      "prob": 23.3,
+      "giusta": 4.29,
+      "minima": 4.5
+     },
+     "under": {
+      "prob": 76.7,
+      "giusta": 1.3,
+      "minima": 1.37
+     }
+    },
+    {
+     "linea": 5.5,
+     "over": {
+      "prob": 11.8,
+      "giusta": 8.45,
+      "minima": 8.87
+     },
+     "under": {
+      "prob": 88.2,
+      "giusta": 1.13,
+      "minima": 1.19
+     }
+    }
+   ],
+   "giocata": false,
+   "cartellini_reali": null,
+   "attesi_pubblicati": null
+  },
+  {
+   "data": "2026-12-14",
+   "ora": "18:30",
+   "casa": "Atalanta",
+   "ospite": "Genoa",
+   "arbitro": "Luca Pairetto",
+   "arbitro_partite": 130,
+   "arbitro_fattore": 1.04,
+   "arbitro_media_cartellini": 4.84,
+   "attesi_squadre": 3.31,
+   "attesi": 3.31,
+   "squilibrio": 0.3,
+   "fonte_squilibrio": "modello gol",
+   "derby": false,
+   "linee": [
+    {
+     "linea": 2.5,
+     "over": {
+      "prob": 63.4,
+      "giusta": 1.58,
+      "minima": 1.66
+     },
+     "under": {
+      "prob": 36.6,
+      "giusta": 2.73,
+      "minima": 2.87
+     }
+    },
+    {
+     "linea": 3.5,
+     "over": {
+      "prob": 42.0,
+      "giusta": 2.38,
+      "minima": 2.5
+     },
+     "under": {
+      "prob": 58.0,
+      "giusta": 1.72,
+      "minima": 1.81
+     }
+    },
+    {
+     "linea": 4.5,
+     "over": {
+      "prob": 24.4,
+      "giusta": 4.1,
+      "minima": 4.31
+     },
+     "under": {
+      "prob": 75.6,
+      "giusta": 1.32,
+      "minima": 1.39
+     }
+    },
+    {
+     "linea": 5.5,
+     "over": {
+      "prob": 12.5,
+      "giusta": 7.97,
+      "minima": 8.37
+     },
+     "under": {
+      "prob": 87.5,
+      "giusta": 1.14,
+      "minima": 1.2
+     }
+    }
+   ],
+   "giocata": false,
+   "cartellini_reali": null,
+   "attesi_pubblicati": null
+  },
+  {
+   "data": "2026-12-14",
+   "ora": "20:45",
+   "casa": "Juventus",
+   "ospite": "Monza",
+   "arbitro": "Matteo Marchetti",
+   "arbitro_partite": 60,
+   "arbitro_fattore": 0.9,
+   "arbitro_media_cartellini": 3.64,
+   "attesi_squadre": 3.26,
+   "attesi": 2.7,
    "squilibrio": 0.56,
    "fonte_squilibrio": "modello gol",
    "derby": false,
@@ -529,203 +673,59 @@
     {
      "linea": 2.5,
      "over": {
-      "prob": 45.9,
-      "giusta": 2.18,
-      "minima": 2.29
+      "prob": 50.0,
+      "giusta": 2.0,
+      "minima": 2.1
      },
      "under": {
-      "prob": 54.1,
-      "giusta": 1.85,
-      "minima": 1.94
+      "prob": 50.0,
+      "giusta": 2.0,
+      "minima": 2.1
      }
     },
     {
      "linea": 3.5,
      "over": {
-      "prob": 25.2,
-      "giusta": 3.97,
-      "minima": 4.17
+      "prob": 28.7,
+      "giusta": 3.48,
+      "minima": 3.65
      },
      "under": {
-      "prob": 74.8,
-      "giusta": 1.34,
-      "minima": 1.4
+      "prob": 71.3,
+      "giusta": 1.4,
+      "minima": 1.47
      }
     },
     {
      "linea": 4.5,
      "over": {
-      "prob": 11.9,
-      "giusta": 8.37,
-      "minima": 8.79
+      "prob": 14.3,
+      "giusta": 6.99,
+      "minima": 7.34
      },
      "under": {
-      "prob": 88.1,
-      "giusta": 1.14,
-      "minima": 1.19
+      "prob": 85.7,
+      "giusta": 1.17,
+      "minima": 1.23
      }
     },
     {
      "linea": 5.5,
      "over": {
-      "prob": 5.0,
-      "giusta": 20.07,
-      "minima": 21.08
+      "prob": 6.3,
+      "giusta": 15.93,
+      "minima": 16.73
      },
      "under": {
-      "prob": 95.0,
-      "giusta": 1.05,
-      "minima": 1.11
+      "prob": 93.7,
+      "giusta": 1.07,
+      "minima": 1.12
      }
     }
    ],
-   "giocata": true,
-   "cartellini_reali": 3,
-   "attesi_pubblicati": 2.49
-  },
-  {
-   "data": "2026-12-07",
-   "ora": "18:30",
-   "casa": "Venezia",
-   "ospite": "Sassuolo",
-   "arbitro": "Daniele Doveri",
-   "arbitro_partite": 162,
-   "arbitro_fattore": 0.85,
-   "arbitro_media_cartellini": 3.0,
-   "attesi_squadre": 4.01,
-   "attesi": 3.35,
-   "squilibrio": 0.1,
-   "fonte_squilibrio": "modello gol",
-   "derby": false,
-   "linee": [
-    {
-     "linea": 2.5,
-     "over": {
-      "prob": 64.2,
-      "giusta": 1.56,
-      "minima": 1.64
-     },
-     "under": {
-      "prob": 35.8,
-      "giusta": 2.79,
-      "minima": 2.93
-     }
-    },
-    {
-     "linea": 3.5,
-     "over": {
-      "prob": 42.8,
-      "giusta": 2.34,
-      "minima": 2.45
-     },
-     "under": {
-      "prob": 57.2,
-      "giusta": 1.75,
-      "minima": 1.84
-     }
-    },
-    {
-     "linea": 4.5,
-     "over": {
-      "prob": 25.0,
-      "giusta": 3.99,
-      "minima": 4.19
-     },
-     "under": {
-      "prob": 75.0,
-      "giusta": 1.33,
-      "minima": 1.4
-     }
-    },
-    {
-     "linea": 5.5,
-     "over": {
-      "prob": 13.0,
-      "giusta": 7.69,
-      "minima": 8.08
-     },
-     "under": {
-      "prob": 87.0,
-      "giusta": 1.15,
-      "minima": 1.21
-     }
-    }
-   ],
-   "giocata": true,
-   "cartellini_reali": 8,
-   "attesi_pubblicati": 2.86
-  },
-  {
-   "data": "2026-12-07",
-   "ora": "20:45",
-   "casa": "Fiorentina",
-   "ospite": "Cagliari",
-   "arbitro": "Kevin Bonacina",
-   "arbitro_partite": 21,
-   "arbitro_fattore": 0.86,
-   "arbitro_media_cartellini": 3.29,
-   "attesi_squadre": 3.8,
-   "attesi": 3.21,
-   "squilibrio": 0.17,
-   "fonte_squilibrio": "modello gol",
-   "derby": false,
-   "linee": [
-    {
-     "linea": 2.5,
-     "over": {
-      "prob": 61.3,
-      "giusta": 1.63,
-      "minima": 1.71
-     },
-     "under": {
-      "prob": 38.7,
-      "giusta": 2.58,
-      "minima": 2.71
-     }
-    },
-    {
-     "linea": 3.5,
-     "over": {
-      "prob": 39.7,
-      "giusta": 2.52,
-      "minima": 2.64
-     },
-     "under": {
-      "prob": 60.3,
-      "giusta": 1.66,
-      "minima": 1.74
-     }
-    },
-    {
-     "linea": 4.5,
-     "over": {
-      "prob": 22.5,
-      "giusta": 4.44,
-      "minima": 4.66
-     },
-     "under": {
-      "prob": 77.5,
-      "giusta": 1.29,
-      "minima": 1.36
-     }
-    },
-    {
-     "linea": 5.5,
-     "over": {
-      "prob": 11.3,
-      "giusta": 8.85,
-      "minima": 9.3
-     },
-     "under": {
-      "prob": 88.7,
-      "giusta": 1.13,
-      "minima": 1.18
-     }
-    }
-   ],
-   "giocata": true,
-   "cartellini_reali": 4,
-   "attesi_pubblicati": 3.06
+   "giocata": false,
+   "cartellini_reali": null,
+   "attesi_pubblicati": null
   }
  ],
  "verifica": {
