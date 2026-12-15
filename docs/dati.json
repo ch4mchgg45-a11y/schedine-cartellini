@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T06:26+00:00",
+ "aggiornato": "2026-12-15T06:43+00:00",
  "stagione": "2026/27",
  "giornata": 15,
  "designazioni_pubblicate": "10/12/2026",
@@ -13,11 +13,11 @@
    "casa": "Udinese",
    "ospite": "Frosinone",
    "arbitro": "Andrea Calzavara",
-   "arbitro_partite": 5,
-   "arbitro_fattore": 0.86,
-   "arbitro_media_cartellini": 2.4,
-   "attesi_squadre": 3.51,
-   "attesi": 2.96,
+   "arbitro_partite": 6,
+   "arbitro_fattore": 0.95,
+   "arbitro_media_cartellini": 3.17,
+   "attesi_squadre": 3.81,
+   "attesi": 3.55,
    "squilibrio": 0.11,
    "fonte_squilibrio": "quote 1X2",
    "derby": false,
@@ -25,59 +25,59 @@
     {
      "linea": 2.5,
      "over": {
-      "prob": 56.0,
-      "giusta": 1.79,
-      "minima": 1.88
+      "prob": 67.9,
+      "giusta": 1.47,
+      "minima": 1.55
      },
      "under": {
-      "prob": 44.0,
-      "giusta": 2.27,
-      "minima": 2.39
+      "prob": 32.1,
+      "giusta": 3.12,
+      "minima": 3.27
      }
     },
     {
      "linea": 3.5,
      "over": {
-      "prob": 34.3,
-      "giusta": 2.91,
-      "minima": 3.06
+      "prob": 47.0,
+      "giusta": 2.13,
+      "minima": 2.23
      },
      "under": {
-      "prob": 65.7,
-      "giusta": 1.52,
-      "minima": 1.6
+      "prob": 53.0,
+      "giusta": 1.89,
+      "minima": 1.98
      }
     },
     {
      "linea": 4.5,
      "over": {
-      "prob": 18.3,
-      "giusta": 5.46,
-      "minima": 5.73
+      "prob": 28.7,
+      "giusta": 3.48,
+      "minima": 3.66
      },
      "under": {
-      "prob": 81.7,
-      "giusta": 1.22,
-      "minima": 1.29
+      "prob": 71.3,
+      "giusta": 1.4,
+      "minima": 1.47
      }
     },
     {
      "linea": 5.5,
      "over": {
-      "prob": 8.6,
-      "giusta": 11.58,
-      "minima": 12.16
+      "prob": 15.6,
+      "giusta": 6.42,
+      "minima": 6.74
      },
      "under": {
-      "prob": 91.4,
-      "giusta": 1.09,
-      "minima": 1.15
+      "prob": 84.4,
+      "giusta": 1.18,
+      "minima": 1.24
      }
     }
    ],
-   "giocata": false,
-   "cartellini_reali": null,
-   "attesi_pubblicati": null
+   "giocata": true,
+   "cartellini_reali": 7,
+   "attesi_pubblicati": 2.96
   },
   {
    "data": "2026-12-12",
@@ -85,11 +85,11 @@
    "casa": "Cagliari",
    "ospite": "Venezia",
    "arbitro": "Ermanno Feliciani",
-   "arbitro_partite": 45,
-   "arbitro_fattore": 0.72,
-   "arbitro_media_cartellini": 2.59,
-   "attesi_squadre": 3.04,
-   "attesi": 2.2,
+   "arbitro_partite": 46,
+   "arbitro_fattore": 0.73,
+   "arbitro_media_cartellini": 2.61,
+   "attesi_squadre": 2.99,
+   "attesi": 2.18,
    "squilibrio": 0.01,
    "fonte_squilibrio": "quote 1X2",
    "derby": false,
@@ -97,39 +97,39 @@
     {
      "linea": 2.5,
      "over": {
-      "prob": 37.5,
-      "giusta": 2.67,
-      "minima": 2.8
+      "prob": 37.1,
+      "giusta": 2.69,
+      "minima": 2.83
      },
      "under": {
-      "prob": 62.5,
-      "giusta": 1.6,
-      "minima": 1.68
+      "prob": 62.9,
+      "giusta": 1.59,
+      "minima": 1.67
      }
     },
     {
      "linea": 3.5,
      "over": {
-      "prob": 18.5,
-      "giusta": 5.4,
-      "minima": 5.67
+      "prob": 18.3,
+      "giusta": 5.48,
+      "minima": 5.75
      },
      "under": {
-      "prob": 81.5,
-      "giusta": 1.23,
-      "minima": 1.29
+      "prob": 81.7,
+      "giusta": 1.22,
+      "minima": 1.28
      }
     },
     {
      "linea": 4.5,
      "over": {
-      "prob": 7.9,
-      "giusta": 12.72,
-      "minima": 13.35
+      "prob": 7.7,
+      "giusta": 12.95,
+      "minima": 13.6
      },
      "under": {
-      "prob": 92.1,
-      "giusta": 1.09,
+      "prob": 92.3,
+      "giusta": 1.08,
       "minima": 1.14
      }
     },
@@ -137,8 +137,8 @@
      "linea": 5.5,
      "over": {
       "prob": 2.9,
-      "giusta": 34.08,
-      "minima": 35.78
+      "giusta": 34.87,
+      "minima": 36.61
      },
      "under": {
       "prob": 97.1,
@@ -147,9 +147,9 @@
      }
     }
    ],
-   "giocata": false,
-   "cartellini_reali": null,
-   "attesi_pubblicati": null
+   "giocata": true,
+   "cartellini_reali": 3,
+   "attesi_pubblicati": 2.2
   },
   {
    "data": "2026-12-12",
@@ -157,11 +157,11 @@
    "casa": "Lecce",
    "ospite": "Sassuolo",
    "arbitro": "Maurizio Mariani",
-   "arbitro_partite": 149,
-   "arbitro_fattore": 1.01,
-   "arbitro_media_cartellini": 3.94,
-   "attesi_squadre": 3.76,
-   "attesi": 3.77,
+   "arbitro_partite": 150,
+   "arbitro_fattore": 1.02,
+   "arbitro_media_cartellini": 4.0,
+   "attesi_squadre": 3.87,
+   "attesi": 3.94,
    "squilibrio": 0.01,
    "fonte_squilibrio": "quote 1X2",
    "derby": false,
@@ -169,59 +169,59 @@
     {
      "linea": 2.5,
      "over": {
-      "prob": 71.7,
-      "giusta": 1.39,
-      "minima": 1.46
+      "prob": 74.3,
+      "giusta": 1.35,
+      "minima": 1.41
      },
      "under": {
-      "prob": 28.3,
-      "giusta": 3.53,
-      "minima": 3.71
+      "prob": 25.7,
+      "giusta": 3.9,
+      "minima": 4.09
      }
     },
     {
      "linea": 3.5,
      "over": {
-      "prob": 51.6,
-      "giusta": 1.94,
-      "minima": 2.04
+      "prob": 54.9,
+      "giusta": 1.82,
+      "minima": 1.91
      },
      "under": {
-      "prob": 48.4,
-      "giusta": 2.07,
-      "minima": 2.17
+      "prob": 45.1,
+      "giusta": 2.22,
+      "minima": 2.33
      }
     },
     {
      "linea": 4.5,
      "over": {
-      "prob": 32.8,
-      "giusta": 3.04,
-      "minima": 3.2
+      "prob": 36.0,
+      "giusta": 2.78,
+      "minima": 2.92
      },
      "under": {
-      "prob": 67.2,
-      "giusta": 1.49,
-      "minima": 1.56
+      "prob": 64.0,
+      "giusta": 1.56,
+      "minima": 1.64
      }
     },
     {
      "linea": 5.5,
      "over": {
-      "prob": 18.7,
-      "giusta": 5.36,
-      "minima": 5.63
+      "prob": 21.1,
+      "giusta": 4.74,
+      "minima": 4.97
      },
      "under": {
-      "prob": 81.3,
-      "giusta": 1.23,
-      "minima": 1.29
+      "prob": 78.9,
+      "giusta": 1.27,
+      "minima": 1.33
      }
     }
    ],
-   "giocata": false,
-   "cartellini_reali": null,
-   "attesi_pubblicati": null
+   "giocata": true,
+   "cartellini_reali": 6,
+   "attesi_pubblicati": 3.77
   },
   {
    "data": "2026-12-12",
@@ -229,11 +229,11 @@
    "casa": "Como",
    "ospite": "Bologna",
    "arbitro": "Marco Guida",
-   "arbitro_partite": 125,
+   "arbitro_partite": 126,
    "arbitro_fattore": 0.94,
-   "arbitro_media_cartellini": 3.65,
-   "attesi_squadre": 4.39,
-   "attesi": 3.89,
+   "arbitro_media_cartellini": 3.67,
+   "attesi_squadre": 4.33,
+   "attesi": 3.83,
    "squilibrio": 0.44,
    "fonte_squilibrio": "quote 1X2",
    "derby": false,
@@ -241,59 +241,59 @@
     {
      "linea": 2.5,
      "over": {
-      "prob": 73.5,
-      "giusta": 1.36,
-      "minima": 1.43
+      "prob": 72.6,
+      "giusta": 1.38,
+      "minima": 1.45
      },
      "under": {
-      "prob": 26.5,
-      "giusta": 3.77,
-      "minima": 3.96
+      "prob": 27.4,
+      "giusta": 3.65,
+      "minima": 3.83
      }
     },
     {
      "linea": 3.5,
      "over": {
-      "prob": 53.8,
-      "giusta": 1.86,
-      "minima": 1.95
+      "prob": 52.7,
+      "giusta": 1.9,
+      "minima": 1.99
      },
      "under": {
-      "prob": 46.2,
-      "giusta": 2.16,
-      "minima": 2.27
+      "prob": 47.3,
+      "giusta": 2.11,
+      "minima": 2.22
      }
     },
     {
      "linea": 4.5,
      "over": {
-      "prob": 35.0,
-      "giusta": 2.86,
-      "minima": 3.0
+      "prob": 33.9,
+      "giusta": 2.95,
+      "minima": 3.1
      },
      "under": {
-      "prob": 65.0,
-      "giusta": 1.54,
-      "minima": 1.61
+      "prob": 66.1,
+      "giusta": 1.51,
+      "minima": 1.59
      }
     },
     {
      "linea": 5.5,
      "over": {
-      "prob": 20.3,
-      "giusta": 4.93,
-      "minima": 5.17
+      "prob": 19.5,
+      "giusta": 5.14,
+      "minima": 5.4
      },
      "under": {
-      "prob": 79.7,
-      "giusta": 1.25,
-      "minima": 1.32
+      "prob": 80.5,
+      "giusta": 1.24,
+      "minima": 1.3
      }
     }
    ],
-   "giocata": false,
-   "cartellini_reali": null,
-   "attesi_pubblicati": null
+   "giocata": true,
+   "cartellini_reali": 4,
+   "attesi_pubblicati": 3.89
   },
   {
    "data": "2026-12-13",
@@ -301,11 +301,11 @@
    "casa": "Lazio",
    "ospite": "Roma",
    "arbitro": "Fabio Maresca",
-   "arbitro_partite": 136,
-   "arbitro_fattore": 1.15,
-   "arbitro_media_cartellini": 4.67,
-   "attesi_squadre": 5.2,
-   "attesi": 6.94,
+   "arbitro_partite": 137,
+   "arbitro_fattore": 1.18,
+   "arbitro_media_cartellini": 4.88,
+   "attesi_squadre": 5.55,
+   "attesi": 7.61,
    "squilibrio": 0.21,
    "fonte_squilibrio": "quote 1X2",
    "derby": true,
@@ -313,59 +313,59 @@
     {
      "linea": 2.5,
      "over": {
-      "prob": 96.5,
-      "giusta": 1.04,
-      "minima": 1.09
+      "prob": 97.9,
+      "giusta": 1.02,
+      "minima": 1.07
      },
      "under": {
-      "prob": 3.5,
-      "giusta": 28.59,
-      "minima": 30.02
+      "prob": 2.1,
+      "giusta": 46.57,
+      "minima": 48.9
      }
     },
     {
      "linea": 3.5,
      "over": {
-      "prob": 90.8,
-      "giusta": 1.1,
-      "minima": 1.16
+      "prob": 93.9,
+      "giusta": 1.06,
+      "minima": 1.12
      },
      "under": {
-      "prob": 9.2,
-      "giusta": 10.86,
-      "minima": 11.4
+      "prob": 6.1,
+      "giusta": 16.44,
+      "minima": 17.26
      }
     },
     {
      "linea": 4.5,
      "over": {
-      "prob": 81.2,
-      "giusta": 1.23,
-      "minima": 1.29
+      "prob": 86.7,
+      "giusta": 1.15,
+      "minima": 1.21
      },
      "under": {
-      "prob": 18.8,
-      "giusta": 5.33,
-      "minima": 5.6
+      "prob": 13.3,
+      "giusta": 7.53,
+      "minima": 7.91
      }
     },
     {
      "linea": 5.5,
      "over": {
-      "prob": 68.4,
-      "giusta": 1.46,
-      "minima": 1.54
+      "prob": 76.1,
+      "giusta": 1.31,
+      "minima": 1.38
      },
      "under": {
-      "prob": 31.6,
-      "giusta": 3.16,
-      "minima": 3.32
+      "prob": 23.9,
+      "giusta": 4.19,
+      "minima": 4.4
      }
     }
    ],
-   "giocata": false,
-   "cartellini_reali": null,
-   "attesi_pubblicati": null
+   "giocata": true,
+   "cartellini_reali": 10,
+   "attesi_pubblicati": 6.94
   },
   {
    "data": "2026-12-13",
@@ -373,11 +373,11 @@
    "casa": "Inter",
    "ospite": "Torino",
    "arbitro": "Luca Zufferli",
-   "arbitro_partite": 47,
-   "arbitro_fattore": 0.74,
-   "arbitro_media_cartellini": 2.77,
-   "attesi_squadre": 2.72,
-   "attesi": 1.82,
+   "arbitro_partite": 48,
+   "arbitro_fattore": 0.75,
+   "arbitro_media_cartellini": 2.81,
+   "attesi_squadre": 2.77,
+   "attesi": 1.9,
    "squilibrio": 0.67,
    "fonte_squilibrio": "quote 1X2",
    "derby": false,
@@ -385,38 +385,38 @@
     {
      "linea": 2.5,
      "over": {
-      "prob": 27.7,
-      "giusta": 3.61,
-      "minima": 3.79
+      "prob": 29.6,
+      "giusta": 3.37,
+      "minima": 3.54
      },
      "under": {
-      "prob": 72.3,
-      "giusta": 1.38,
-      "minima": 1.45
+      "prob": 70.4,
+      "giusta": 1.42,
+      "minima": 1.49
      }
     },
     {
      "linea": 3.5,
      "over": {
-      "prob": 11.9,
-      "giusta": 8.41,
-      "minima": 8.83
+      "prob": 13.1,
+      "giusta": 7.63,
+      "minima": 8.01
      },
      "under": {
-      "prob": 88.1,
-      "giusta": 1.13,
-      "minima": 1.19
+      "prob": 86.9,
+      "giusta": 1.15,
+      "minima": 1.21
      }
     },
     {
      "linea": 4.5,
      "over": {
-      "prob": 4.4,
-      "giusta": 22.91,
-      "minima": 24.06
+      "prob": 5.0,
+      "giusta": 20.15,
+      "minima": 21.16
      },
      "under": {
-      "prob": 95.6,
+      "prob": 95.0,
       "giusta": 1.05,
       "minima": 1.1
      }
@@ -424,20 +424,20 @@
     {
      "linea": 5.5,
      "over": {
-      "prob": 1.4,
-      "giusta": 71.05,
-      "minima": 74.61
+      "prob": 1.7,
+      "giusta": 60.57,
+      "minima": 63.6
      },
      "under": {
-      "prob": 98.6,
-      "giusta": 1.01,
-      "minima": 1.06
+      "prob": 98.3,
+      "giusta": 1.02,
+      "minima": 1.07
      }
     }
    ],
-   "giocata": false,
-   "cartellini_reali": null,
-   "attesi_pubblicati": null
+   "giocata": true,
+   "cartellini_reali": 4,
+   "attesi_pubblicati": 1.82
   },
   {
    "data": "2026-12-13",
@@ -445,11 +445,11 @@
    "casa": "Parma",
    "ospite": "Fiorentina",
    "arbitro": "Davide Massa",
-   "arbitro_partite": 156,
-   "arbitro_fattore": 1.14,
-   "arbitro_media_cartellini": 4.83,
-   "attesi_squadre": 3.96,
-   "attesi": 4.24,
+   "arbitro_partite": 157,
+   "arbitro_fattore": 1.15,
+   "arbitro_media_cartellini": 4.89,
+   "attesi_squadre": 4.1,
+   "attesi": 4.46,
    "squilibrio": 0.44,
    "fonte_squilibrio": "quote 1X2",
    "derby": false,
@@ -457,59 +457,59 @@
     {
      "linea": 2.5,
      "over": {
-      "prob": 78.5,
-      "giusta": 1.27,
-      "minima": 1.34
+      "prob": 81.2,
+      "giusta": 1.23,
+      "minima": 1.29
      },
      "under": {
-      "prob": 21.5,
-      "giusta": 4.66,
-      "minima": 4.89
+      "prob": 18.8,
+      "giusta": 5.32,
+      "minima": 5.58
      }
     },
     {
      "linea": 3.5,
      "over": {
-      "prob": 60.5,
-      "giusta": 1.65,
-      "minima": 1.74
+      "prob": 64.2,
+      "giusta": 1.56,
+      "minima": 1.64
      },
      "under": {
-      "prob": 39.5,
-      "giusta": 2.53,
-      "minima": 2.66
+      "prob": 35.8,
+      "giusta": 2.79,
+      "minima": 2.93
      }
     },
     {
      "linea": 4.5,
      "over": {
-      "prob": 41.7,
-      "giusta": 2.4,
-      "minima": 2.52
+      "prob": 45.7,
+      "giusta": 2.19,
+      "minima": 2.3
      },
      "under": {
-      "prob": 58.3,
-      "giusta": 1.71,
-      "minima": 1.8
+      "prob": 54.3,
+      "giusta": 1.84,
+      "minima": 1.93
      }
     },
     {
      "linea": 5.5,
      "over": {
-      "prob": 25.8,
-      "giusta": 3.88,
-      "minima": 4.07
+      "prob": 29.3,
+      "giusta": 3.41,
+      "minima": 3.59
      },
      "under": {
-      "prob": 74.2,
-      "giusta": 1.35,
-      "minima": 1.41
+      "prob": 70.7,
+      "giusta": 1.41,
+      "minima": 1.48
      }
     }
    ],
-   "giocata": false,
-   "cartellini_reali": null,
-   "attesi_pubblicati": null
+   "giocata": true,
+   "cartellini_reali": 7,
+   "attesi_pubblicati": 4.24
   },
   {
    "data": "2026-12-13",
@@ -517,11 +517,11 @@
    "casa": "Napoli",
    "ospite": "Milan",
    "arbitro": "Matteo Marcenaro",
-   "arbitro_partite": 54,
+   "arbitro_partite": 55,
    "arbitro_fattore": 1.04,
-   "arbitro_media_cartellini": 4.36,
-   "attesi_squadre": 3.14,
-   "attesi": 3.22,
+   "arbitro_media_cartellini": 4.3,
+   "attesi_squadre": 3.1,
+   "attesi": 3.17,
    "squilibrio": 0.13,
    "fonte_squilibrio": "quote 1X2",
    "derby": false,
@@ -529,59 +529,59 @@
     {
      "linea": 2.5,
      "over": {
-      "prob": 61.5,
-      "giusta": 1.63,
-      "minima": 1.71
+      "prob": 60.6,
+      "giusta": 1.65,
+      "minima": 1.73
      },
      "under": {
-      "prob": 38.5,
-      "giusta": 2.6,
-      "minima": 2.73
+      "prob": 39.4,
+      "giusta": 2.54,
+      "minima": 2.67
      }
     },
     {
      "linea": 3.5,
      "over": {
-      "prob": 39.9,
-      "giusta": 2.5,
-      "minima": 2.63
+      "prob": 39.0,
+      "giusta": 2.56,
+      "minima": 2.69
      },
      "under": {
-      "prob": 60.1,
-      "giusta": 1.66,
-      "minima": 1.75
+      "prob": 61.0,
+      "giusta": 1.64,
+      "minima": 1.72
      }
     },
     {
      "linea": 4.5,
      "over": {
-      "prob": 22.7,
-      "giusta": 4.41,
-      "minima": 4.63
+      "prob": 21.9,
+      "giusta": 4.56,
+      "minima": 4.79
      },
      "under": {
-      "prob": 77.3,
-      "giusta": 1.29,
-      "minima": 1.36
+      "prob": 78.1,
+      "giusta": 1.28,
+      "minima": 1.35
      }
     },
     {
      "linea": 5.5,
      "over": {
-      "prob": 11.4,
-      "giusta": 8.77,
-      "minima": 9.21
+      "prob": 10.9,
+      "giusta": 9.16,
+      "minima": 9.61
      },
      "under": {
-      "prob": 88.6,
-      "giusta": 1.13,
-      "minima": 1.19
+      "prob": 89.1,
+      "giusta": 1.12,
+      "minima": 1.18
      }
     }
    ],
-   "giocata": false,
-   "cartellini_reali": null,
-   "attesi_pubblicati": null
+   "giocata": true,
+   "cartellini_reali": 3,
+   "attesi_pubblicati": 3.22
   },
   {
    "data": "2026-12-14",
@@ -589,11 +589,11 @@
    "casa": "Atalanta",
    "ospite": "Genoa",
    "arbitro": "Luca Pairetto",
-   "arbitro_partite": 130,
+   "arbitro_partite": 131,
    "arbitro_fattore": 1.04,
-   "arbitro_media_cartellini": 4.84,
-   "attesi_squadre": 3.31,
-   "attesi": 3.3,
+   "arbitro_media_cartellini": 4.68,
+   "attesi_squadre": 3.17,
+   "attesi": 3.14,
    "squilibrio": 0.33,
    "fonte_squilibrio": "quote 1X2",
    "derby": false,
@@ -601,59 +601,59 @@
     {
      "linea": 2.5,
      "over": {
-      "prob": 63.2,
-      "giusta": 1.58,
-      "minima": 1.66
+      "prob": 59.9,
+      "giusta": 1.67,
+      "minima": 1.75
      },
      "under": {
-      "prob": 36.8,
-      "giusta": 2.72,
-      "minima": 2.85
+      "prob": 40.1,
+      "giusta": 2.49,
+      "minima": 2.62
      }
     },
     {
      "linea": 3.5,
      "over": {
-      "prob": 41.8,
-      "giusta": 2.4,
-      "minima": 2.51
+      "prob": 38.3,
+      "giusta": 2.61,
+      "minima": 2.74
      },
      "under": {
-      "prob": 58.2,
-      "giusta": 1.72,
-      "minima": 1.8
+      "prob": 61.7,
+      "giusta": 1.62,
+      "minima": 1.7
      }
     },
     {
      "linea": 4.5,
      "over": {
-      "prob": 24.2,
-      "giusta": 4.14,
-      "minima": 4.35
+      "prob": 21.3,
+      "giusta": 4.68,
+      "minima": 4.92
      },
      "under": {
-      "prob": 75.8,
-      "giusta": 1.32,
-      "minima": 1.38
+      "prob": 78.7,
+      "giusta": 1.27,
+      "minima": 1.33
      }
     },
     {
      "linea": 5.5,
      "over": {
-      "prob": 12.4,
-      "giusta": 8.07,
-      "minima": 8.47
+      "prob": 10.5,
+      "giusta": 9.49,
+      "minima": 9.97
      },
      "under": {
-      "prob": 87.6,
-      "giusta": 1.14,
-      "minima": 1.2
+      "prob": 89.5,
+      "giusta": 1.12,
+      "minima": 1.17
      }
     }
    ],
-   "giocata": false,
-   "cartellini_reali": null,
-   "attesi_pubblicati": null
+   "giocata": true,
+   "cartellini_reali": 2,
+   "attesi_pubblicati": 3.3
   },
   {
    "data": "2026-12-14",
@@ -661,11 +661,11 @@
    "casa": "Juventus",
    "ospite": "Monza",
    "arbitro": "Matteo Marchetti",
-   "arbitro_partite": 60,
+   "arbitro_partite": 61,
    "arbitro_fattore": 0.9,
-   "arbitro_media_cartellini": 3.64,
-   "attesi_squadre": 3.26,
-   "attesi": 2.7,
+   "arbitro_media_cartellini": 3.61,
+   "attesi_squadre": 3.2,
+   "attesi": 2.66,
    "squilibrio": 0.55,
    "fonte_squilibrio": "quote 1X2",
    "derby": false,
@@ -673,161 +673,161 @@
     {
      "linea": 2.5,
      "over": {
-      "prob": 50.1,
-      "giusta": 1.99,
-      "minima": 2.09
+      "prob": 49.2,
+      "giusta": 2.03,
+      "minima": 2.13
      },
      "under": {
-      "prob": 49.9,
-      "giusta": 2.01,
-      "minima": 2.11
+      "prob": 50.8,
+      "giusta": 1.97,
+      "minima": 2.07
      }
     },
     {
      "linea": 3.5,
      "over": {
-      "prob": 28.9,
-      "giusta": 3.46,
-      "minima": 3.64
+      "prob": 28.0,
+      "giusta": 3.57,
+      "minima": 3.74
      },
      "under": {
-      "prob": 71.1,
-      "giusta": 1.41,
-      "minima": 1.48
+      "prob": 72.0,
+      "giusta": 1.39,
+      "minima": 1.46
      }
     },
     {
      "linea": 4.5,
      "over": {
-      "prob": 14.4,
-      "giusta": 6.95,
-      "minima": 7.29
+      "prob": 13.8,
+      "giusta": 7.23,
+      "minima": 7.59
      },
      "under": {
-      "prob": 85.6,
-      "giusta": 1.17,
-      "minima": 1.23
+      "prob": 86.2,
+      "giusta": 1.16,
+      "minima": 1.22
      }
     },
     {
      "linea": 5.5,
      "over": {
-      "prob": 6.3,
-      "giusta": 15.81,
-      "minima": 16.6
+      "prob": 6.0,
+      "giusta": 16.65,
+      "minima": 17.48
      },
      "under": {
-      "prob": 93.7,
-      "giusta": 1.07,
+      "prob": 94.0,
+      "giusta": 1.06,
       "minima": 1.12
      }
     }
    ],
-   "giocata": false,
-   "cartellini_reali": null,
-   "attesi_pubblicati": null
+   "giocata": true,
+   "cartellini_reali": 3,
+   "attesi_pubblicati": 2.7
   }
  ],
  "verifica": {
-  "partite": 20,
-  "attesi_media": 3.21,
-  "reali_media": 3.55,
+  "partite": 30,
+  "attesi_media": 3.31,
+  "reali_media": 4.0,
   "linee": [
    {
     "linea": 2.5,
-    "prob_media_over": 60.4,
-    "over_reali_%": 80.0
+    "prob_media_over": 60.8,
+    "over_reali_%": 83.3
    },
    {
     "linea": 3.5,
-    "prob_media_over": 39.7,
-    "over_reali_%": 40.0
+    "prob_media_over": 40.9,
+    "over_reali_%": 46.7
    },
    {
     "linea": 4.5,
-    "prob_media_over": 23.1,
-    "over_reali_%": 20.0
+    "prob_media_over": 24.9,
+    "over_reali_%": 26.7
    },
    {
     "linea": 5.5,
-    "prob_media_over": 12.1,
-    "over_reali_%": 20.0
+    "prob_media_over": 14.0,
+    "over_reali_%": 26.7
    }
   ],
-  "ultima_giornata": 14,
+  "ultima_giornata": 15,
   "ultima": [
    {
-    "casa": "Bologna",
-    "ospite": "Roma",
-    "arbitro": "Matteo Marcenaro",
-    "attesi": 4.24,
-    "reali": 6
+    "casa": "Udinese",
+    "ospite": "Frosinone",
+    "arbitro": "Andrea Calzavara",
+    "attesi": 2.96,
+    "reali": 7
    },
    {
-    "casa": "Monza",
-    "ospite": "Como",
-    "arbitro": "Mazzoni",
-    "attesi": 3.72,
-    "reali": 1
-   },
-   {
-    "casa": "Frosinone",
-    "ospite": "Inter",
-    "arbitro": "Livio Marinelli",
-    "attesi": 3.17,
+    "casa": "Cagliari",
+    "ospite": "Venezia",
+    "arbitro": "Ermanno Feliciani",
+    "attesi": 2.2,
     "reali": 3
    },
    {
-    "casa": "Napoli",
-    "ospite": "Lecce",
-    "arbitro": "Luca Zufferli",
-    "attesi": 2.13,
-    "reali": 1
+    "casa": "Lecce",
+    "ospite": "Sassuolo",
+    "arbitro": "Maurizio Mariani",
+    "attesi": 3.77,
+    "reali": 6
    },
    {
-    "casa": "Genoa",
-    "ospite": "Torino",
-    "arbitro": "Di Loreto",
-    "attesi": 3.24,
+    "casa": "Como",
+    "ospite": "Bologna",
+    "arbitro": "Marco Guida",
+    "attesi": 3.89,
     "reali": 4
    },
    {
     "casa": "Lazio",
-    "ospite": "Atalanta",
-    "arbitro": "Juan Luca Sacchi",
-    "attesi": 3.29,
-    "reali": 6
+    "ospite": "Roma",
+    "arbitro": "Fabio Maresca",
+    "attesi": 6.94,
+    "reali": 10
    },
    {
-    "casa": "Juventus",
-    "ospite": "Udinese",
-    "arbitro": "Rosario Abisso",
-    "attesi": 2.9,
-    "reali": 2
+    "casa": "Inter",
+    "ospite": "Torino",
+    "arbitro": "Luca Zufferli",
+    "attesi": 1.82,
+    "reali": 4
    },
    {
-    "casa": "Milan",
-    "ospite": "Parma",
-    "arbitro": "Daniele Chiffi",
-    "attesi": 2.49,
+    "casa": "Parma",
+    "ospite": "Fiorentina",
+    "arbitro": "Davide Massa",
+    "attesi": 4.24,
+    "reali": 7
+   },
+   {
+    "casa": "Napoli",
+    "ospite": "Milan",
+    "arbitro": "Matteo Marcenaro",
+    "attesi": 3.22,
     "reali": 3
    },
    {
-    "casa": "Venezia",
-    "ospite": "Sassuolo",
-    "arbitro": "Daniele Doveri",
-    "attesi": 2.86,
-    "reali": 8
+    "casa": "Atalanta",
+    "ospite": "Genoa",
+    "arbitro": "Luca Pairetto",
+    "attesi": 3.3,
+    "reali": 2
    },
    {
-    "casa": "Fiorentina",
-    "ospite": "Cagliari",
-    "arbitro": "Kevin Bonacina",
-    "attesi": 3.06,
-    "reali": 4
+    "casa": "Juventus",
+    "ospite": "Monza",
+    "arbitro": "Matteo Marchetti",
+    "attesi": 2.7,
+    "reali": 3
    }
   ]
  },
- "media_cartellini_stagione": 3.29,
- "partite_storico_aggiunte": 0
+ "media_cartellini_stagione": 3.4,
+ "partite_storico_aggiunte": 10
 }
