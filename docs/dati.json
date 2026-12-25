@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T21:17+00:00",
+ "aggiornato": "2026-12-25T16:37+00:00",
  "stagione": "2026/27",
  "giornata": 16,
  "designazioni_pubblicate": "16/12/2026",
@@ -17,7 +17,7 @@
    "arbitro_fattore": 0.97,
    "arbitro_media_cartellini": 3.91,
    "attesi_squadre": 5.51,
-   "attesi": 5.2,
+   "attesi": 5.19,
    "squilibrio": 0.18,
    "fonte_squilibrio": "modello gol",
    "derby": false,
@@ -57,7 +57,7 @@
      },
      "under": {
       "prob": 41.4,
-      "giusta": 2.42,
+      "giusta": 2.41,
       "minima": 2.54
      }
     },
@@ -125,7 +125,7 @@
      "over": {
       "prob": 8.6,
       "giusta": 11.68,
-      "minima": 12.27
+      "minima": 12.26
      },
      "under": {
       "prob": 91.4,
@@ -137,8 +137,8 @@
      "linea": 5.5,
      "over": {
       "prob": 3.3,
-      "giusta": 30.54,
-      "minima": 32.07
+      "giusta": 30.53,
+      "minima": 32.06
      },
      "under": {
       "prob": 96.7,
@@ -182,12 +182,12 @@
     {
      "linea": 3.5,
      "over": {
-      "prob": 59.1,
+      "prob": 59.0,
       "giusta": 1.69,
       "minima": 1.78
      },
      "under": {
-      "prob": 40.9,
+      "prob": 41.0,
       "giusta": 2.44,
       "minima": 2.56
      }
@@ -319,7 +319,7 @@
      },
      "under": {
       "prob": 26.3,
-      "giusta": 3.81,
+      "giusta": 3.8,
       "minima": 4.0
      }
     },
@@ -459,7 +459,7 @@
      "over": {
       "prob": 45.2,
       "giusta": 2.21,
-      "minima": 2.33
+      "minima": 2.32
      },
      "under": {
       "prob": 54.8,
@@ -484,7 +484,7 @@
      "linea": 4.5,
      "over": {
       "prob": 11.6,
-      "giusta": 8.64,
+      "giusta": 8.63,
       "minima": 9.07
      },
      "under": {
@@ -497,8 +497,8 @@
      "linea": 5.5,
      "over": {
       "prob": 4.8,
-      "giusta": 20.84,
-      "minima": 21.88
+      "giusta": 20.83,
+      "minima": 21.87
      },
      "under": {
       "prob": 95.2,
@@ -531,7 +531,7 @@
      "over": {
       "prob": 68.9,
       "giusta": 1.45,
-      "minima": 1.53
+      "minima": 1.52
      },
      "under": {
       "prob": 31.1,
@@ -642,7 +642,7 @@
      "over": {
       "prob": 9.2,
       "giusta": 10.83,
-      "minima": 11.38
+      "minima": 11.37
      },
      "under": {
       "prob": 90.8,
