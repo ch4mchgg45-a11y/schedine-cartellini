@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-25T21:18+00:00",
+ "aggiornato": "2026-12-26T15:43+00:00",
  "stagione": "2026/27",
  "giornata": 16,
- "designazioni_pubblicate": "16/12/2026",
+ "designazioni_pubblicate": null,
  "variazioni": [],
- "errore_aia": null,
+ "errore_aia": "AIA non raggiungibile: https://www.aia-figc.it/designazioni/can/",
  "margine_sicurezza_%": 5,
  "partite": [
   {
@@ -70,7 +70,7 @@
      },
      "under": {
       "prob": 58.3,
-      "giusta": 1.72,
+      "giusta": 1.71,
       "minima": 1.8
      }
     }
@@ -137,8 +137,8 @@
      "linea": 5.5,
      "over": {
       "prob": 3.3,
-      "giusta": 30.53,
-      "minima": 32.06
+      "giusta": 30.52,
+      "minima": 32.05
      },
      "under": {
       "prob": 96.7,
@@ -320,7 +320,7 @@
      "under": {
       "prob": 26.3,
       "giusta": 3.8,
-      "minima": 4.0
+      "minima": 3.99
      }
     },
     {
@@ -464,7 +464,7 @@
      "under": {
       "prob": 54.8,
       "giusta": 1.82,
-      "minima": 1.91
+      "minima": 1.92
      }
     },
     {
@@ -485,7 +485,7 @@
      "over": {
       "prob": 11.6,
       "giusta": 8.63,
-      "minima": 9.07
+      "minima": 9.06
      },
      "under": {
       "prob": 88.4,
@@ -497,8 +497,8 @@
      "linea": 5.5,
      "over": {
       "prob": 4.8,
-      "giusta": 20.83,
-      "minima": 21.87
+      "giusta": 20.82,
+      "minima": 21.86
      },
      "under": {
       "prob": 95.2,
@@ -686,12 +686,12 @@
     {
      "linea": 3.5,
      "over": {
-      "prob": 23.3,
+      "prob": 23.4,
       "giusta": 4.28,
       "minima": 4.5
      },
      "under": {
-      "prob": 76.7,
+      "prob": 76.6,
       "giusta": 1.3,
       "minima": 1.37
      }
@@ -700,7 +700,7 @@
      "linea": 4.5,
      "over": {
       "prob": 10.8,
-      "giusta": 9.28,
+      "giusta": 9.27,
       "minima": 9.74
      },
      "under": {
@@ -713,8 +713,8 @@
      "linea": 5.5,
      "over": {
       "prob": 4.4,
-      "giusta": 22.82,
-      "minima": 23.96
+      "giusta": 22.81,
+      "minima": 23.95
      },
      "under": {
       "prob": 95.6,
