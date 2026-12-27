@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T20:07+00:00",
+ "aggiornato": "2026-12-27T16:15+00:00",
  "stagione": "2026/27",
  "giornata": 16,
  "designazioni_pubblicate": "16/12/2026",
@@ -31,7 +31,7 @@
      },
      "under": {
       "prob": 11.8,
-      "giusta": 8.49,
+      "giusta": 8.48,
       "minima": 8.91
      }
     },
@@ -98,7 +98,7 @@
      "linea": 2.5,
      "over": {
       "prob": 39.0,
-      "giusta": 2.57,
+      "giusta": 2.56,
       "minima": 2.69
      },
      "under": {
@@ -124,7 +124,7 @@
      "linea": 4.5,
      "over": {
       "prob": 8.6,
-      "giusta": 11.68,
+      "giusta": 11.67,
       "minima": 12.26
      },
      "under": {
@@ -137,8 +137,8 @@
      "linea": 5.5,
      "over": {
       "prob": 3.3,
-      "giusta": 30.52,
-      "minima": 32.05
+      "giusta": 30.51,
+      "minima": 32.04
      },
      "under": {
       "prob": 96.7,
@@ -713,8 +713,8 @@
      "linea": 5.5,
      "over": {
       "prob": 4.4,
-      "giusta": 22.81,
-      "minima": 23.95
+      "giusta": 22.8,
+      "minima": 23.94
      },
      "under": {
       "prob": 95.6,
