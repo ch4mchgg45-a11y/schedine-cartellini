@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T22:14+00:00",
+ "aggiornato": "2027-01-02T16:19+00:00",
  "stagione": "2026/27",
  "giornata": 17,
  "designazioni_pubblicate": "29/12/2026",
@@ -72,8 +72,8 @@
      "linea": 5.5,
      "over": {
       "prob": 6.4,
-      "giusta": 15.54,
-      "minima": 16.32
+      "giusta": 15.53,
+      "minima": 16.31
      },
      "under": {
       "prob": 93.6,
@@ -110,7 +110,7 @@
      },
      "under": {
       "prob": 7.0,
-      "giusta": 14.32,
+      "giusta": 14.31,
       "minima": 15.03
      }
     },
@@ -176,12 +176,12 @@
     {
      "linea": 2.5,
      "over": {
-      "prob": 58.5,
+      "prob": 58.6,
       "giusta": 1.71,
       "minima": 1.79
      },
      "under": {
-      "prob": 41.5,
+      "prob": 41.4,
       "giusta": 2.41,
       "minima": 2.53
      }
@@ -217,7 +217,7 @@
      "over": {
       "prob": 9.9,
       "giusta": 10.1,
-      "minima": 10.61
+      "minima": 10.6
      },
      "under": {
       "prob": 90.1,
@@ -254,7 +254,7 @@
      },
      "under": {
       "prob": 12.7,
-      "giusta": 7.88,
+      "giusta": 7.87,
       "minima": 8.27
      }
     },
@@ -288,7 +288,7 @@
      "linea": 5.5,
      "over": {
       "prob": 39.8,
-      "giusta": 2.51,
+      "giusta": 2.52,
       "minima": 2.64
      },
      "under": {
@@ -433,7 +433,7 @@
      "over": {
       "prob": 7.5,
       "giusta": 13.28,
-      "minima": 13.95
+      "minima": 13.94
      },
      "under": {
       "prob": 92.5,
@@ -492,7 +492,7 @@
      "over": {
       "prob": 14.1,
       "giusta": 7.11,
-      "minima": 7.47
+      "minima": 7.46
      },
      "under": {
       "prob": 85.9,
@@ -504,7 +504,7 @@
      "linea": 5.5,
      "over": {
       "prob": 6.2,
-      "giusta": 16.26,
+      "giusta": 16.25,
       "minima": 17.07
      },
      "under": {
@@ -563,8 +563,8 @@
      "linea": 4.5,
      "over": {
       "prob": 4.9,
-      "giusta": 20.55,
-      "minima": 21.58
+      "giusta": 20.54,
+      "minima": 21.56
      },
      "under": {
       "prob": 95.1,
@@ -576,8 +576,8 @@
      "linea": 5.5,
      "over": {
       "prob": 1.6,
-      "giusta": 61.85,
-      "minima": 64.95
+      "giusta": 61.81,
+      "minima": 64.9
      },
      "under": {
       "prob": 98.4,
